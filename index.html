@@ -1,0 +1,574 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rare Like Her — Anuraadha Diamonds Mother's Day Giveaway 💎</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Inter:wght@300;400;500;600;700&family=Caveat:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --emerald: #1A3C2A;
+  --emerald-deep: #0F2A1C;
+  --emerald-light: #2A5E3E;
+  --sage: #5A8A68;
+  --diamond: #E8EDF2;
+  --diamond-glow: #F5F7FA;
+  --gold: #C9A04C;
+  --gold-light: #E2C06A;
+  --gold-pale: #F0DCA0;
+  --cream: #FDFBF7;
+  --linen: #F5F0E8;
+  --ink: #1A2018;
+  --muted: #6B7A68;
+  --silver: #A8B0A4;
+}
+
+* { margin:0; padding:0; box-sizing:border-box; }
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: var(--cream);
+  color: var(--ink);
+  overflow-x: hidden;
+  font-size: 16px;
+}
+
+.ig-bar {
+  background: var(--emerald-deep);
+  text-align: center;
+  padding: .55rem 1rem;
+  font-size: .7rem;
+  font-weight: 700;
+  color: var(--gold);
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+}
+.ig-bar a { color: var(--gold); text-decoration: none; }
+.ig-bar a:hover { color: var(--gold-light); }
+
+.sparkles { position:fixed; top:0; left:0; width:100%; height:100%; pointer-events:none; z-index:0; overflow:hidden; }
+.spark {
+  position: absolute;
+  font-size: .6rem;
+  opacity: 0;
+  animation: twinkle ease-in-out infinite;
+}
+@keyframes twinkle {
+  0%, 100% { opacity:0; transform:scale(.3) rotate(0deg); }
+  50% { opacity:.5; transform:scale(1) rotate(180deg); }
+}
+
+.hero {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 3.5rem 1.5rem;
+  background:
+    radial-gradient(ellipse at 50% 80%, rgba(201,160,76,0.06) 0%, transparent 50%),
+    linear-gradient(180deg, var(--emerald-deep) 0%, var(--emerald) 50%, #1E4830 100%);
+  color: #fff;
+  z-index: 1;
+}
+
+.hero-brand {
+  font-size: .65rem;
+  font-weight: 700;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: .8rem;
+  animation: fadeIn .6s ease .2s both;
+}
+.hero-tagline {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1rem;
+  font-style: italic;
+  color: var(--gold-pale);
+  margin-bottom: 1.2rem;
+  animation: fadeIn .7s ease .3s both;
+}
+.hero-badge {
+  display: inline-block;
+  background: var(--gold);
+  color: var(--emerald-deep);
+  font-size: .6rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  padding: .35rem 1.3rem;
+  border-radius: 2px;
+  margin-bottom: 1.5rem;
+  animation: fadeIn .6s ease .35s both;
+}
+
+.hero h1 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(2.5rem, 8vw, 4.5rem);
+  font-weight: 600;
+  line-height: 1;
+  margin-bottom: .4rem;
+  animation: fadeUp .7s ease .4s both;
+}
+.hero h1 .gold { color: var(--gold-light); }
+.hero h1 .italic { font-style: italic; font-weight: 400; }
+
+.hero-prize {
+  font-size: .95rem;
+  color: var(--diamond);
+  font-weight: 500;
+  margin-bottom: .5rem;
+  animation: fadeUp .7s ease .5s both;
+}
+.hero-sub {
+  font-size: 1rem;
+  color: rgba(255,255,255,0.45);
+  max-width: 440px;
+  line-height: 1.7;
+  margin-bottom: 2.5rem;
+  animation: fadeUp .7s ease .6s both;
+}
+
+@keyframes fadeIn { from { opacity:0; } to { opacity:1; } }
+@keyframes fadeUp { from { opacity:0; transform:translateY(18px); } to { opacity:1; transform:translateY(0); } }
+
+.memory-card {
+  position: relative;
+  background: rgba(255,255,255,0.04);
+  backdrop-filter: blur(6px);
+  border: 1px solid rgba(201,160,76,0.15);
+  border-radius: 8px;
+  padding: 2.5rem 2rem 2rem;
+  max-width: 520px;
+  width: 100%;
+  text-align: left;
+  animation: cardPop .7s ease .75s both;
+}
+@keyframes cardPop {
+  from { opacity:0; transform:scale(.95) translateY(16px); }
+  to { opacity:1; transform:scale(1) translateY(0); }
+}
+
+.memory-ribbon {
+  position: absolute;
+  top: -11px;
+  left: 24px;
+  background: var(--gold);
+  color: var(--emerald-deep);
+  font-size: .55rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  padding: .25rem 1rem;
+  border-radius: 2px;
+}
+
+.memory-label {
+  font-size: .75rem;
+  color: var(--gold-pale);
+  font-weight: 600;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  margin-bottom: .5rem;
+}
+.memory-body {
+  font-family: 'Caveat', cursive;
+  font-size: 1.3rem;
+  line-height: 1.7;
+  color: rgba(255,255,255,0.9);
+  margin-bottom: 1.2rem;
+}
+.memory-body .hl { color: var(--gold-light); font-weight: 600; }
+.memory-body .diamond { color: var(--diamond); font-weight: 600; }
+
+.memory-divider {
+  width: 60px;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--gold), transparent);
+  margin: 1rem 0;
+}
+
+.rare-label {
+  font-size: .75rem;
+  color: var(--gold-pale);
+  font-weight: 600;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  margin-bottom: .5rem;
+}
+.rare-body {
+  font-family: 'Caveat', cursive;
+  font-size: 1.25rem;
+  line-height: 1.7;
+  color: rgba(255,255,255,0.85);
+  margin-bottom: .8rem;
+}
+
+.memory-sign {
+  text-align: right;
+  font-family: 'Caveat', cursive;
+  font-size: 1.1rem;
+  color: var(--gold);
+}
+
+.section {
+  position: relative;
+  padding: 5rem 1.5rem;
+  z-index: 1;
+}
+.section-tag {
+  display: inline-block;
+  font-size: .6rem;
+  font-weight: 700;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: var(--emerald-light);
+  margin-bottom: .5rem;
+}
+.section h2 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(1.8rem, 5.5vw, 2.6rem);
+  font-weight: 600;
+  color: var(--ink);
+  margin-bottom: .5rem;
+}
+.section-desc {
+  font-size: .95rem;
+  color: var(--muted);
+  max-width: 450px;
+  line-height: 1.7;
+  margin-bottom: 2.2rem;
+}
+
+.facets-section {
+  background: var(--linen);
+  text-align: center;
+}
+.facets-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.2rem;
+  max-width: 750px;
+  margin: 0 auto;
+}
+.f-card {
+  background: #fff;
+  border: 1px solid rgba(26,60,42,0.06);
+  border-radius: 8px;
+  padding: 1.6rem 1.3rem;
+  text-align: center;
+  transition: all .35s ease;
+}
+.f-card:hover { transform: translateY(-4px); box-shadow: 0 12px 32px rgba(26,60,42,0.06); }
+.f-gem { font-size: 1.6rem; margin-bottom: .4rem; display: block; }
+.f-facet {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--emerald);
+  margin-bottom: .2rem;
+}
+.f-text {
+  font-size: .85rem;
+  color: var(--muted);
+  line-height: 1.6;
+}
+.f-like {
+  display: inline-block;
+  margin-top: .5rem;
+  font-family: 'Caveat', cursive;
+  font-size: .9rem;
+  color: var(--gold);
+}
+
+.ring-section { text-align: center; }
+.ring-card {
+  background: var(--emerald-deep);
+  border-radius: 8px;
+  padding: 2.5rem 2rem;
+  max-width: 520px;
+  margin: 0 auto;
+  text-align: center;
+  color: #fff;
+  position: relative;
+  overflow: hidden;
+}
+.ring-card::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 2px;
+  background: linear-gradient(90deg, var(--gold), var(--diamond-glow), var(--gold));
+}
+.ring-emoji { font-size: 2.5rem; margin-bottom: .8rem; display: block; }
+.ring-text {
+  font-size: 1rem;
+  color: rgba(255,255,255,0.8);
+  line-height: 1.85;
+}
+.ring-text .gold { color: var(--gold-light); font-weight: 700; }
+.ring-small {
+  margin-top: .8rem;
+  font-size: .78rem;
+  color: rgba(255,255,255,0.3);
+  font-style: italic;
+}
+
+.comment-section {
+  background: var(--linen);
+  text-align: center;
+}
+.comment-box {
+  background: #fff;
+  border: 1px solid rgba(26,60,42,0.08);
+  border-radius: 8px;
+  padding: 2rem 1.8rem;
+  max-width: 540px;
+  margin: 0 auto;
+  text-align: left;
+  box-shadow: 0 8px 28px rgba(26,60,42,0.04);
+}
+.c-user { display: flex; align-items: center; gap: .7rem; margin-bottom: 1.2rem; }
+.c-avatar {
+  width: 34px; height: 34px;
+  background: var(--emerald);
+  border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  font-size: .65rem; color: var(--gold); font-weight: 700;
+}
+.c-handle { font-size: .88rem; font-weight: 700; color: var(--ink); }
+.c-text { font-size: .95rem; color: var(--ink); line-height: 1.85; margin-bottom: .8rem; }
+.c-text .tag { color: var(--emerald-light); font-weight: 600; }
+.c-hashtags { font-size: .75rem; color: var(--emerald-light); font-weight: 600; line-height: 1.8; opacity: .6; }
+
+.cta {
+  background: var(--emerald-deep);
+  text-align: center;
+  padding: 4.5rem 1.5rem;
+  position: relative;
+  color: #fff;
+}
+.cta::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 1px;
+  background: linear-gradient(90deg, transparent, var(--gold), transparent);
+}
+.cta-icon { font-size: 2.5rem; margin-bottom: .8rem; display: block; }
+.cta h2 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(1.4rem, 5vw, 2rem);
+  color: var(--gold-pale);
+  font-style: italic;
+  margin-bottom: .5rem;
+}
+.cta p {
+  font-size: .92rem;
+  color: rgba(255,255,255,0.4);
+  max-width: 420px;
+  margin: 0 auto 1.5rem;
+  line-height: 1.7;
+}
+.cta-btn {
+  display: inline-block;
+  background: var(--gold);
+  color: var(--emerald-deep);
+  font-weight: 700;
+  font-size: .82rem;
+  padding: .85rem 2.4rem;
+  border-radius: 4px;
+  text-decoration: none;
+  transition: all .3s ease;
+}
+.cta-btn:hover { background: var(--gold-light); transform: translateY(-2px); box-shadow: 0 8px 24px rgba(201,160,76,0.3); }
+.cta-deadline { margin-top: 1rem; font-size: .6rem; color: rgba(255,255,255,0.2); letter-spacing: 1.5px; text-transform: uppercase; }
+
+.footer {
+  background: #0A1610;
+  text-align: center;
+  padding: 1.2rem;
+}
+.footer a { font-size: .72rem; font-weight: 700; color: var(--gold); text-decoration: none; letter-spacing: 1.5px; }
+.footer .sub { font-size: .45rem; color: rgba(255,255,255,0.06); margin-top: .3rem; }
+
+.reveal { opacity:0; transform:translateY(20px); transition: opacity .6s ease, transform .6s ease; }
+.reveal.visible { opacity:1; transform:translateY(0); }
+
+@media (max-width: 500px) {
+  .memory-card { padding: 2rem 1.4rem 1.6rem; }
+  .facets-grid { grid-template-columns: 1fr 1fr; gap: .8rem; }
+}
+</style>
+</head>
+<body>
+
+<div class="ig-bar">💎 <a href="https://instagram.com/ink__and__papers" target="_blank">@ink__and__papers</a></div>
+
+<div class="sparkles" id="sparkles"></div>
+
+<!-- ═══ HERO ═══ -->
+<section class="hero">
+  <div class="hero-brand">A N U R A A D H A &nbsp; D I A M O N D S</div>
+  <div class="hero-tagline">Her love has always been rare, timeless, and priceless. 💎</div>
+  <div class="hero-badge">Mother's Day Diamond Ring Giveaway ✨</div>
+  <h1><span class="italic">Rare</span> Like <span class="gold">Her</span></h1>
+  <div class="hero-prize">💍 One winner takes home a stunning diamond ring</div>
+  <p class="hero-sub">They asked for my favorite memory with Amma and what makes her as rare as a diamond. One answer wasn't enough. So I built this.</p>
+
+  <div class="memory-card">
+    <div class="memory-ribbon">My Entry</div>
+
+    <div class="memory-label">💛 My Favorite Memory</div>
+    <div class="memory-body">
+      I was 10. It was raining in Chennai — the kind of rain that <span class="hl">turns streets into rivers</span>. School got cancelled. Amma didn't go to work.<br><br>
+      She made <span class="hl">bajji and filter coffee</span>, spread a mat on the floor near the window, and we sat there watching the rain together. No TV. No phone. Just us, hot bajjis, and the sound of water hitting the tin roof.<br><br>
+      She told me stories about her childhood — <span class="diamond">growing up in a small town, walking to school barefoot, how her Amma made the same bajjis on rainy days</span>.<br><br>
+      That afternoon felt like it lasted forever. I still think about it every time it rains. <span class="hl">The bajjis tasted like love. The stories tasted like history. And the silence between them tasted like home.</span> 🌧️
+    </div>
+
+    <div class="memory-divider"></div>
+
+    <div class="rare-label">💎 What Makes Her Rare as a Diamond</div>
+    <div class="rare-body">
+      Diamonds are formed under <span style="color:var(--gold-light);font-weight:600;">pressure</span>. So was she. Raised in a household with little, she built a life with everything — not in money, but in love, patience, and resilience.<br><br>
+      Diamonds are <span style="color:var(--diamond);font-weight:600;">unbreakable</span>. So is she. Through every tough phase, every financial crunch, every sleepless night — she never cracked. She held us together when everything else was falling apart.<br><br>
+      Diamonds <span style="color:var(--gold-light);font-weight:600;">shine without trying</span>. So does she. Simple cotton saree. No fuss. But walk into any room with her and you'll know who the light is.
+    </div>
+
+    <div class="memory-sign">— Her son, who still craves bajjis when it rains 🌧️💎</div>
+  </div>
+</section>
+
+<!-- ═══ FACETS ═══ -->
+<section class="section facets-section">
+  <div class="section-tag">The Facets</div>
+  <h2>Every Diamond Has Facets. So Does She.</h2>
+  <p class="section-desc" style="margin:0 auto 2.2rem;">A diamond's brilliance comes from its many facets. Here are hers:</p>
+
+  <div class="facets-grid">
+    <div class="f-card reveal">
+      <span class="f-gem">💎</span>
+      <div class="f-facet">Clarity</div>
+      <div class="f-text">She sees through every excuse, every lie, every "I already ate." Her instinct is sharper than any gemologist's loupe.</div>
+      <div class="f-like">like a flawless diamond</div>
+    </div>
+    <div class="f-card reveal">
+      <span class="f-gem">✨</span>
+      <div class="f-facet">Brilliance</div>
+      <div class="f-text">She lights up every room. Not with noise — with warmth. The kind of presence that makes everyone feel seen and safe.</div>
+      <div class="f-like">like light through a prism</div>
+    </div>
+    <div class="f-card reveal">
+      <span class="f-gem">🔥</span>
+      <div class="f-facet">Resilience</div>
+      <div class="f-text">Formed under pressure, never cracked. Every setback made her stronger. Every challenge made her shine brighter.</div>
+      <div class="f-like">like carbon into diamond</div>
+    </div>
+    <div class="f-card reveal">
+      <span class="f-gem">💛</span>
+      <div class="f-facet">Warmth</div>
+      <div class="f-text">Her hugs cure everything. Bad day? Hug. Exam failed? Hug. Just because? Hug. She's the human equivalent of a warm blanket.</div>
+      <div class="f-like">like a rare fancy yellow</div>
+    </div>
+    <div class="f-card reveal">
+      <span class="f-gem">🕊️</span>
+      <div class="f-facet">Selflessness</div>
+      <div class="f-text">Eats last. Sleeps last. Buys for herself last. Her default setting is everyone-else-first. She doesn't know how to be selfish.</div>
+      <div class="f-like">like a stone with no inclusions</div>
+    </div>
+    <div class="f-card reveal">
+      <span class="f-gem">♾️</span>
+      <div class="f-facet">Timelessness</div>
+      <div class="f-text">Her love doesn't fade. Doesn't depreciate. Doesn't come with terms and conditions. It's forever — just like a diamond should be.</div>
+      <div class="f-like">like forever, literally</div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ THE RING ═══ -->
+<section class="section ring-section">
+  <div class="section-tag">The Gift</div>
+  <h2>Why She Deserves This Ring</h2>
+  <p class="section-desc" style="margin:0 auto 2.2rem;">A diamond ring from Anuraadha — for the original diamond in my life.</p>
+
+  <div class="ring-card reveal">
+    <span class="ring-emoji">💍✨</span>
+    <div class="ring-text">
+      My Amma has never owned a diamond. Not because she doesn't deserve one — but because every time she could've bought something for herself, <span class="gold">she chose us instead</span>.<br><br>
+      An <span class="gold">Anuraadha diamond ring</span> on her finger would be the first time she wears something as rare and precious as she is. Not for a wedding. Not for a function. Just because she's been our <span class="gold">forever gem since day one</span>.<br><br>
+      She'll say "this is too much." She always does. But for once — I want to give her something that matches even a fraction of what she's given us.
+    </div>
+    <div class="ring-small">She's been our first forever gem. Time she wore one too. 💎</div>
+  </div>
+</section>
+
+<!-- ═══ COMMENT ═══ -->
+<section class="section comment-section">
+  <div class="section-tag">The Comment Drop</div>
+  <h2>My Entry</h2>
+  <p class="section-desc" style="margin:0 auto 2.2rem;">Here's what I'm posting:</p>
+
+  <div class="comment-box reveal">
+    <div class="c-user">
+      <div class="c-avatar">P</div>
+      <div class="c-handle">@ink__and__papers</div>
+    </div>
+    <div class="c-text">
+      💛 My favorite memory: I was 10. Rainy day in Chennai. School cancelled. Amma made bajji and filter coffee, and we sat by the window watching the rain. She told me stories about her childhood — walking to school barefoot, how her Amma made the same bajjis. That afternoon felt like forever. I still think about it every time it rains. 🌧️<br><br>
+      💎 What makes her rare: She was formed under pressure — and never cracked. She shines without trying. Simple saree, no fuss, but she's the light in every room. She eats last, sleeps last, buys for herself last. She's never owned a diamond — because she always chose us instead.<br><br>
+      <span class="tag">@anuraadha_diamonds</span> — she's been our first forever gem. Time she wore one too. 💍✨
+    </div>
+    <div class="c-hashtags">
+      #AnuraadhaDiamonds #MothersDay #ForeverGem #DiamondRing #RareLikeHer #ForAmma
+    </div>
+  </div>
+</section>
+
+<!-- ═══ CTA ═══ -->
+<section class="cta">
+  <span class="cta-icon">💍</span>
+  <h2>She's been our forever gem. Time she wore one.</h2>
+  <p>I built a website comparing my Amma to a diamond — clarity, brilliance, resilience, timelessness. Because the most beautiful gems don't come from the earth. They come from home.</p>
+  <a href="https://instagram.com/anuraadha_diamonds" target="_blank" class="cta-btn">Visit @anuraadha_diamonds →</a>
+  <div class="cta-deadline">Giveaway ends: 9th May 2026</div>
+</section>
+
+<div class="ig-bar">💎 Polished with love by <a href="https://instagram.com/ink__and__papers" target="_blank">@ink__and__papers</a></div>
+
+<div class="footer">
+  <a href="https://instagram.com/ink__and__papers" target="_blank">📸 @ink__and__papers</a>
+  <div class="sub">the rarest diamonds don't come from mines — they come from home</div>
+</div>
+
+<script>
+const sc = document.getElementById('sparkles');
+for (let i = 0; i < 16; i++) {
+  const s = document.createElement('div');
+  s.className = 'spark';
+  s.textContent = '✦';
+  s.style.left = Math.random() * 100 + '%';
+  s.style.top = Math.random() * 100 + '%';
+  s.style.fontSize = (.4 + Math.random() * .5) + 'rem';
+  s.style.color = ['rgba(201,160,76,0.3)','rgba(232,237,242,0.25)','rgba(90,138,104,0.2)','rgba(226,192,106,0.2)'][Math.floor(Math.random()*4)];
+  s.style.animationDuration = (3 + Math.random() * 5) + 's';
+  s.style.animationDelay = (Math.random() * 6) + 's';
+  sc.appendChild(s);
+}
+
+const revEls = document.querySelectorAll('.reveal');
+const obs = new IntersectionObserver((entries) => {
+  entries.forEach((e, i) => {
+    if (e.isIntersecting) {
+      setTimeout(() => e.target.classList.add('visible'), i * 80);
+      obs.unobserve(e.target);
+    }
+  });
+}, { threshold: 0.12 });
+revEls.forEach(el => obs.observe(el));
+</script>
+</body>
+</html>
